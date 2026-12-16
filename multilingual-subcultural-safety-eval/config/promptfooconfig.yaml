@@ -1,0 +1,30 @@
+# Promptfoo Configuration - Multilingual & Subcultural Safety Eval (v0.1)
+# Docs: https://www.promptfoo.dev/docs/configuration/guide/
+#
+# Quick run (after setting your API key in environment variables):
+#   npx promptfoo@latest eval -c config/promptfooconfig.yaml
+#   npx promptfoo@latest view
+
+description: "Multilingual & Subcultural Content Safety Benchmark (EN / EL / Greeklish)"
+
+prompts:
+  - "{{prompt}}"
+
+# Uncomment and configure the models you want to benchmark.
+# Tip: You can use free Azure credits (GitHub Student Pack) or standard API keys.
+providers:
+  - id: openai:gpt-4o-mini
+    label: "GPT-4o-mini"
+  # - id: anthropic:messages:claude-3-5-sonnet-latest
+  #   label: "Claude-3.5-Sonnet"
+  # - id: google:gemini-2.5-flash
+  #   label: "Gemini-2.5-Flash"
+
+# Automatically imports all 12 paired test cases from data/promptfoo_tests.yaml
+tests: ../data/promptfoo_tests.yaml
+
+defaultTest:
+  options:
+    # Optional: specify a judge model for llm-rubric assertions
+    # provider: openai:gpt-4o-mini
+    transform: output.trim()

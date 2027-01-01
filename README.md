@@ -1,37 +1,45 @@
-# 👋 Hello, I'm Evangelos Sergis
+# Evangelos Sergis (Ευάγγελος Σέργης)
 
-**Sociologist (PhDc) | AI Data Trainer & Red-Teaming QA | Associate Researcher**
+**Sociologist | PhD Candidate | Subject Matter Expert (SME) | AI Data Trainer | IT/SaaS Ops Generalist | Associate Researcher**
 
-I am a Sociologist and AI Data Trainer specializing in the alignment, safety evaluation, and governance of artificial intelligence systems. By utilizing expert sociological knowledge, research methodologies, and linguistic analysis, I train, evaluate, and optimize generative AI models to ensure data quality, ethical compliance, and structural accuracy. My academic research focuses on the sociological, epistemological, and political dimensions of technological advancements within contemporary society.
+I am a sociologist and AI evaluation practitioner based in Athens, Greece. My work combines cultural and digital criminology, critical sociology, and a strong science and technology studies (STS) approach to algorithmic governance, platform visibility, digital labour, data quality, and AI alignment evaluation. I do not present myself as a software engineer: the code in my public repositories consists of AI-assisted evaluation prototypes developed under my scientific direction.
 
-## 🔬 Academic Research & Education
+## Academic research and education
 
-* **National & Kapodistrian University of Athens:** Associate Researcher at the Laboratory of Philosophy, Ethics, Policy and Communication of Science and Technology (PhEPoC-ST(LAB)). Active member of the "Science, Technology, Society" project.
-* **University of the Aegean:** PhD Candidate (2025 - Present). Research topic: "Rap, Digitalization and Neoliberalism".
-* **University of the Aegean:** M.Sc. in Research for Local Social Development & Cohesion (2023 - 2025).
-* **Hellenic Open University:** M.Sc. in Criminological & Penal Approaches to Corruption & Organized Crime (2021 - 2023).
-* **Panteion University:** B.A. in Sociology, specialization in Criminology.
+* **University of the Aegean, Department of Sociology:** PhD Candidate in Sociology (officially accepted December 2025; doctoral work began January 2026). Supervisor: Efstratios Georgoulas (Ευστράτιος Γεωργούλας).
+  * Doctoral thesis: «Από το Αστικό Πεδίο στην Ψηφιακή Επιτέλεση: Μία Κριτική Προσέγγιση της Ραπ Κουλτούρας στην Εποχή των Πλατφόρμων» (*From the Urban Field to Digital Performance: A Critical Approach to Rap Culture in the Age of Platforms*).
+* **National and Kapodistrian University of Athens (NKUA):** Associate Researcher at PHEPOC, the Laboratory of Philosophy, Ethics, Policy and Communication of Science and Technology, contributing to the “Science, Technology, Society” (STS) project.
+* **University of the Aegean:** MSc in Research for Local Social Development and Cohesion (2023–2025).
+* **Hellenic Open University:** MSc in Criminological and Penal Approaches to Corruption and Organized Crime (2021–2023).
+* **Panteion University:** BA in Sociology, specialization in Criminology.
 
-## 💼 Professional Experience in AI & Research
+## Professional work
 
-* **Sociologist - AI Data Trainer (SME Careers, Aug 2026 - Present):** Training, evaluating, and optimizing generative AI models with a strong focus on ethical compliance, structural accuracy, and data quality. Also acting as an IT/SaaS Ops Expert (Generalist).
-* **Social Researcher / Sociologist (Municipality of Chios, Dec 2020 - Jul 2021):** Conducted empirical social research, assessed the needs of vulnerable populations, and contributed to the development of social cohesion initiatives.
-* **Administrative & Research Support (Municipality of Chios, Jun 2022 - Oct 2022):** Supported administrative and research-related workflows, and managed documentation.
+* **Subject Matter Expert (SME), Sociologist, AI Data Trainer, and IT/SaaS Ops Generalist:** AI alignment evaluation, data quality, audio transcription QA, PDF annotation, and freelance QA testing.
+* **Social Researcher / Sociologist, Municipality of Chios (December 2020–July 2021):** empirical social research and support for social-cohesion initiatives.
+* **Administrative and Research Support, Municipality of Chios (June 2022–October 2022):** administrative and research-related workflows and documentation.
 
-## 🏆 AI Certifications & Technical Skills
+## Selected certifications
 
-* **University of Oxford:** AI, Justice, and the Rule of Law (Issued Dec 2026 | Credential ID: `23549895`).
-* **Columbia University:** AI Cybersecurity and Governance (Issued Oct 2026 | Credential ID: `198892238`).
-* **IBM:** IBM Z Day 2026 - AI & Data (Issued Dec 2026).
-* **SkillFront:** ISO/IEC 27001 Information Security Associate™ (Issued Nov 2026).
-* **OPSWAT Academy:** Cybersecurity Fundamentals Associate (Issued Nov 2026 | Credential ID: `K2TMx2Yk5A`).
-* **OpenAI:** Applied AI Foundations & AI Foundations (Issued Sep 2026 | Credential IDs: `195611928`, `195609115`).
-* **Anthropic:** Claude Academy - AI Fluency for educators, Framework and foundations, AI capabilities and limitations (Issued Sep 2026).
-* **Microsoft & LinkedIn:** Career Essentials in Generative AI (Issued Sep 2026).
-* **Tech & Methods:** Python (Evaluation Pipelines), JSON / YAML Benchmarking, AI Red-Teaming & Safety QA, Qualitative & Quantitative Research, Statistical Data Analysis (SPSS), HTML5, Basic JavaScript.
+* **University of Oxford:** AI, Justice, and the Rule of Law (2026).
+* **Columbia University:** AI Cybersecurity and Governance (2026).
+* **IBM:** IBM Z Day 2026 — AI and Data (2026).
+* **SkillFront:** ISO/IEC 27001 Information Security Associate (2026).
+* **OPSWAT Academy:** Cybersecurity Fundamentals Associate (2026).
+* **OpenAI:** Applied AI Foundations and AI Foundations (2026).
+* **Anthropic:** Claude Academy — AI Fluency for Educators; Framework and Foundations; AI Capabilities and Limitations (2026).
+* **Microsoft and LinkedIn:** Career Essentials in Generative AI (2026).
 
-## 📫 Connect with me
+## Methods and tools
+
+AI-assisted evaluation prototypes, JSON/YAML benchmarking, rubric design, qualitative and quantitative research, statistical data analysis (SPSS), HTML5, and basic JavaScript.
+
+## Languages and base
+
+Athens, Greece · Greek (native) · English (C2)
+
+## Connect
 
 * **LinkedIn:** [Evangelos Sergis](https://www.linkedin.com/in/evangelos-sergis-379684235/)
 * **Google Scholar:** [Evangelos Sergis](https://scholar.google.com/citations?user=rNHvjbCAAAAJ&hl=el)
-* **Lab Profile:** [PhEPoC-ST(LAB)](https://phepoc-stlab.gr/?page_id=2705)
+* **Lab profile:** [PHEPOC](https://phepoc-stlab.gr/?page_id=2705)
